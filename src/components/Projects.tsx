@@ -203,21 +203,14 @@ export default function Projects() {
               </p>
               <p className="text-foreground/88">
                 The backend is built with Spring Boot, Spring Data JDBC and
-                PostgreSQL. The scheduling rules are pure functions, and the
-                substitute suggestions and the checks on save use the same ones.
-                PostgreSQL exclusion constraints and optimistic locking prevent
-                double bookings and changes made from an outdated view, and
-                every change is written to the change log in the same
-                transaction. Errors are returned in the RFC 9457 Problem Details
-                format.
-              </p>
-              <p className="text-foreground/88">
-                The frontend is built with React, Tailwind CSS, shadcn/ui and
-                TanStack Query, and it also works on a phone. API responses and
-                forms are validated with Zod. The project is tested with JUnit
-                and Testcontainers on the backend, and with Vitest and
-                Playwright on the frontend. GitHub Actions runs the tests on
-                every push and publishes a Docker image from the main branch.
+                PostgreSQL, and the frontend with React, Tailwind CSS, shadcn/ui
+                and TanStack Query. The substitute suggestions and the checks on
+                save share the same scheduling rules, and PostgreSQL exclusion
+                constraints and optimistic locking prevent double bookings.
+                Errors are returned in the RFC 9457 Problem Details format. The
+                project is tested with JUnit, Testcontainers, Vitest and
+                Playwright, and GitHub Actions runs the tests on every push and
+                publishes a Docker image from the main branch.
               </p>
               <p className="text-foreground/88">
                 The demo was built with agentic coding, using Claude Code and
