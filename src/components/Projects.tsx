@@ -63,22 +63,21 @@ export default function Projects() {
         className=""
       >
         <Project
-          title="Webstore Platform Project"
+          title="Webstore"
           description={
             <>
               <p className="text-foreground/88">
-                The project consists of a customer-facing webstore and a CRM
-                application*, both developed as independent applications within
-                a single monorepo. Both applications follow a Backend for
-                Frontend (BFF) pattern implemented with Spring Boot, and each
-                includes its own frontend, BFF, authorization server, resource
-                server, and reverse proxy. Authentication and authorization are
-                handled via OAuth2 and OpenID Connect through dedicated
-                authorization servers, while protected REST APIs are exposed by
-                resource servers backed by PostgreSQL.
+                The project is a customer-facing webstore that follows the
+                Backend for Frontend (BFF) pattern. It consists of a frontend
+                and four Spring Boot services in a single monorepo: a BFF, an
+                authorization server, a resource server, and a reverse proxy.
+                Authentication and authorization are handled via OAuth2 and
+                OpenID Connect through the authorization server, which also
+                handles user registration and login. The resource server exposes
+                the store's data as a protected REST API backed by PostgreSQL.
               </p>
               <p className="text-foreground/88">
-                The frontend (store) is implemented with Next.js and styled
+                The frontend is implemented with Next.js and styled
                 using Tailwind CSS and shadcn/ui. Data fetching is handled
                 through a mix of server components and TanStack Query for
                 caching, prefetching, and loading/error handling. The BFF
@@ -86,9 +85,6 @@ export default function Projects() {
                 never handles tokens directly. A reverse proxy service unifies
                 the frontend and BFF under one origin, avoids CORS issues, and
                 enables secure cookie handling.
-              </p>
-              <p className="text-muted-foreground/80 text-sm font-light -mt-2">
-                *CRM is in progress and contains only initial code.
               </p>
             </>
           }
@@ -187,7 +183,7 @@ export default function Projects() {
         />
 
         <Project
-          title="Shift Cover"
+          title="Substitute Scheduling Demo"
           description={
             <>
               <p className="text-foreground/88">
@@ -364,7 +360,7 @@ export default function Projects() {
         />
 
         <Project
-          title="AWS GitHub CI/CD project"
+          title="AWS GitHub CI/CD Project"
           description={
             <>
               <p className="text-foreground/88">
