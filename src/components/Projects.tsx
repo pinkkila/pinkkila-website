@@ -14,6 +14,7 @@ import verkkoonTunkeutuminen from "@/assets/verkkoon-tunkeutuminen.png";
 import reactNative from "@/assets/react-native.png";
 import bffPattern from "@/assets/bff-pattern.png";
 import roomReservationApi from "@/assets/room-reservation-api.png";
+import shiftCoverDayBoard from "@/assets/shift-cover-day-board.png";
 
 const transitionVariants = {
   item: {
@@ -183,6 +184,85 @@ export default function Projects() {
             },
           ]}
           githubLink="https://github.com/pinkkila/bff-pattern"
+        />
+
+        <Project
+          title="Shift Cover"
+          description={
+            <>
+              <p className="text-foreground/88">
+                A demo application that helps a cleaning company's supervisor
+                rearrange the day when a cleaner is absent. Reporting an absence
+                opens the cleaner's visits, and for each open visit the app
+                lists the possible substitutes in order of suitability, with the
+                reasons shown, and tells why the other cleaners can't take it.
+                If nobody can, it suggests the next suitable times. After a
+                visit is reassigned, moved or cancelled, the app drafts a
+                message for the customer. The project was built as an
+                assignment, and all of its data is fictional.
+              </p>
+              <p className="text-foreground/88">
+                The backend is built with Spring Boot, Spring Data JDBC and
+                PostgreSQL. The scheduling rules are pure functions, and the
+                substitute suggestions and the checks on save use the same ones.
+                PostgreSQL exclusion constraints and optimistic locking prevent
+                double bookings and changes made from an outdated view, and
+                every change is written to the change log in the same
+                transaction. Errors are returned in the RFC 9457 Problem Details
+                format.
+              </p>
+              <p className="text-foreground/88">
+                The frontend is built with React, Tailwind CSS, shadcn/ui and
+                TanStack Query, and it also works on a phone. API responses and
+                forms are validated with Zod. The project is tested with JUnit
+                and Testcontainers on the backend, and with Vitest and
+                Playwright on the frontend. GitHub Actions runs the tests on
+                every push and publishes a Docker image from the main branch.
+              </p>
+              <p className="text-foreground/88">
+                The demo was built with agentic coding, using Claude Code and
+                JetBrains Air. It is deployed at{" "}
+                <a
+                  target="_blank"
+                  href="https://shift-cover.pinkkila.com"
+                  rel="noopener noreferrer"
+                  className="text-foreground font-medium hover:underline hover:text-accent-foreground"
+                >
+                  shift-cover.pinkkila.com
+                </a>
+                . The user interface is in Finnish.
+              </p>
+            </>
+          }
+          stack={[
+            "Java",
+            "Spring Boot",
+            "Spring Data JDBC",
+            "TypeScript",
+            "React",
+            "Vite",
+            "Tailwind CSS",
+            "shadcn/ui",
+            "TanStack Query",
+            "Zod",
+            "REST API",
+            "RFC 9457",
+            "PostgreSQL",
+            "Flyway",
+            "Testing",
+            "JUnit",
+            "Testcontainers",
+            "Vitest",
+            "Playwright",
+            "Docker",
+            "GitHub Actions",
+            "CI/CD",
+            "AWS",
+          ]}
+          carouselImages={[
+            { src: shiftCoverDayBoard, alt: "Shift Cover day board image" },
+          ]}
+          githubLink="https://github.com/pinkkila/shift-cover"
         />
 
         <Project
