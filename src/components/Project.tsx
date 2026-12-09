@@ -1,4 +1,5 @@
 import React from "react";
+import { ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button.tsx";
 import githubLogo from "@/assets/github-mark-white.svg";
 import { Badge } from "@/components/ui/badge.tsx";
@@ -11,6 +12,8 @@ type ProjectProps = {
   stack: string[];
   carouselImages: TCarouselImg[];
   githubLink: string;
+  liveLink?: string;
+  liveNote?: string;
 };
 
 export default function Project({
@@ -19,6 +22,8 @@ export default function Project({
   stack,
   carouselImages,
   githubLink,
+  liveLink,
+  liveNote,
 }: ProjectProps) {
   return (
     <section className="py-16 md:py-24">
@@ -55,7 +60,7 @@ export default function Project({
             )}
           </div>
         </div>
-        <div className="space-y-3 -m-2 sm:-m-4">
+        <div className="flex flex-wrap items-center gap-x-2 -m-2 sm:-m-4">
           <Button asChild variant="link">
             <a
               target="_blank"
@@ -72,6 +77,24 @@ export default function Project({
               View on GitHub
             </a>
           </Button>
+          {liveLink && (
+            <Button asChild variant="link" className="has-[>svg]:px-4">
+              <a
+                target="_blank"
+                href={liveLink}
+                rel="noopener noreferrer"
+                className="text-foreground font-bold hover:underline hover:text-accent-foreground"
+              >
+                <ExternalLink className="size-5" />
+                View live demo
+                {liveNote && (
+                  <span className="text-muted-foreground font-normal">
+                    ({liveNote})
+                  </span>
+                )}
+              </a>
+            </Button>
+          )}
         </div>
       </div>
     </section>

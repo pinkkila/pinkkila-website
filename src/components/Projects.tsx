@@ -210,16 +210,7 @@ export default function Projects() {
               </p>
               <p className="text-foreground/88">
                 The demo was built with agentic coding, using Claude Code and
-                JetBrains Air. It is deployed at{" "}
-                <a
-                  target="_blank"
-                  href="https://shift-cover.pinkkila.com"
-                  rel="noopener noreferrer"
-                  className="text-foreground font-medium hover:underline hover:text-accent-foreground"
-                >
-                  shift-cover.pinkkila.com
-                </a>
-                . The user interface is in Finnish.
+                JetBrains Air. The user interface is in Finnish.
               </p>
             </>
           }
@@ -252,6 +243,7 @@ export default function Projects() {
             { src: shiftCoverDayBoard, alt: "Shift Cover day board image" },
           ]}
           githubLink="https://github.com/pinkkila/shift-cover"
+          liveLink="https://shift-cover.pinkkila.com"
         />
 
         <Project
@@ -276,18 +268,6 @@ export default function Projects() {
                 aggregates hourly electricity data into daily metrics, including
                 total production and consumption, average prices, and sequences
                 of consecutive negative prices.{" "}
-              </p>
-              <p className="text-foreground/88">
-                The project is currently deployed at{" "}
-                <a
-                  target="_blank"
-                  href="https://dev.pinkkila.com"
-                  rel="noopener noreferrer"
-                  className="text-foreground font-medium hover:underline hover:text-accent-foreground"
-                >
-                  dev.pinkkila.com
-                </a>
-                . The app is designed for desktop use only.
               </p>
             </>
           }
@@ -314,6 +294,8 @@ export default function Projects() {
             { src: restDashboardDay, alt: "Rest API & Dashboard Day image" },
           ]}
           githubLink="https://github.com/pinkkila/dev-academy-spring-2025-exercise"
+          liveLink="https://dev.pinkkila.com"
+          liveNote="desktop only"
         />
 
         <Project
