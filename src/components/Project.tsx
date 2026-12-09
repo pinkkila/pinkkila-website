@@ -78,15 +78,19 @@ export default function Project({
             </a>
           </Button>
           {liveLink && (
-            <Button asChild variant="link" className="has-[>svg]:px-4">
+            <Button
+              asChild
+              variant="link"
+              className="group hover:no-underline has-[>svg]:px-4"
+            >
               <a
                 target="_blank"
                 href={liveLink}
                 rel="noopener noreferrer"
-                className="text-foreground font-bold hover:underline hover:text-accent-foreground"
+                className="text-foreground font-bold hover:text-accent-foreground"
               >
                 <ExternalLink className="size-5" />
-                View live demo
+                <span className="group-hover:underline">View live demo</span>
                 {liveNote && (
                   <span className="text-muted-foreground font-normal">
                     ({liveNote})
